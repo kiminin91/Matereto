@@ -1,0 +1,20 @@
+MATERETO PWA — ARCHIVOS LISTOS
+
+CONTENIDO
+- index.html: juego MateReto adaptado para iPhone.
+- manifest.webmanifest: datos de instalación e iconos.
+- service-worker.js: caché para abrir el juego sin conexión después de la primera visita.
+- icons/: iconos de la aplicación.
+
+INSTALACIÓN EN IPHONE
+1. Publica TODO el contenido de esta carpeta en un hosting que sirva HTTPS (por ejemplo, GitHub Pages, Netlify o Vercel). No cambies los nombres ni la estructura de archivos.
+2. Abre la dirección HTTPS publicada en Safari en el iPhone.
+3. Pulsa Compartir (cuadrado con flecha hacia arriba).
+4. Elige “Añadir a pantalla de inicio”.
+5. Deja el nombre MateReto y pulsa “Añadir”.
+6. Abre MateReto desde el nuevo icono. La primera visita necesita internet; después, el juego y sus recursos locales quedan disponibles sin conexión.
+
+IMPORTANTE
+- Una PWA no es un archivo IPA ni una app publicada en App Store.
+- El service worker requiere HTTPS (o localhost durante desarrollo).
+- Las fuentes de Google pueden necesitar internet; el juego tiene fuentes alternativas.
